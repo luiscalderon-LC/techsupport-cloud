@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<nav class="bg-blue-700 text-white p-5 flex justify-between">
+    <h1 class="text-2xl font-bold">TechSupport Cloud</h1>
+    <div class="space-x-5">
+        <a href="/">Inicio</a>
+        <a href="/nosotros">Nosotros</a>
+        <a href="/servicios">Servicios</a>
+        <a href="/contacto">Contacto</a>
+    </div>
+</nav>
+
+<section class="p-10">
+    <h2 class="text-4xl font-bold text-blue-800 text-center mb-8">Enviar Solicitud</h2>
+
+    <form method="POST" class="max-w-xl mx-auto bg-white p-8 rounded-xl shadow-lg space-y-4">
+
+        <input name="nombre" type="text" placeholder="Nombre"
+            class="w-full p-3 border rounded" required>
+
+        <input name="correo" type="email" placeholder="Correo"
+            class="w-full p-3 border rounded" required>
+
+        <input name="telefono" type="text" placeholder="Teléfono"
+            class="w-full p-3 border rounded">
+
+        <select name="servicio" class="w-full p-3 border rounded">
+            <option>Mantenimiento de computadoras</option>
+            <option>Reparación de laptops</option>
+            <option>Instalación de software</option>
+            <option>Soporte remoto</option>
+            <option>Configuración de redes domésticas</option>
+            <option>Diagnóstico técnico</option>
+        </select>
+
+        <textarea name="mensaje" placeholder="Mensaje"
+            class="w-full p-3 border rounded"></textarea>
+
+        <button class="w-full bg-blue-600 hover:bg-blue-800 text-white px-6 py-3 rounded-lg transition-all">
+            Enviar Solicitud
+        </button>
+    </form>
+</section>
+
+</body>
+</html>

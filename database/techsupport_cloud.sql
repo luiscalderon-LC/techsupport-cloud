@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS techsupport_cloud;
+USE techsupport_cloud;
+
+CREATE TABLE IF NOT EXISTS clientes(
+id INT AUTO_INCREMENT PRIMARY KEY,
+nombre VARCHAR(100) NOT NULL,
+correo VARCHAR(100) UNIQUE NOT NULL,
+telefono VARCHAR(20),
+servicio VARCHAR(100),
+mensaje TEXT,
+fecha_registro TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE USER IF NOT EXISTS 'techuser'@'%' IDENTIFIED BY 'Tech1234*';
+
+GRANT ALL PRIVILEGES ON techsupport_cloud.* TO 'techuser'@'%';
+
+FLUSH PRIVILEGES;

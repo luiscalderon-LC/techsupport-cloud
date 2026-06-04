@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Servicios</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<nav class="bg-blue-700 text-white p-5 flex justify-between">
+    <h1 class="text-2xl font-bold">TechSupport Cloud</h1>
+    <div class="space-x-5">
+        <a href="/">Inicio</a>
+        <a href="/nosotros">Nosotros</a>
+        <a href="/servicios">Servicios</a>
+        <a href="/contacto">Contacto</a>
+    </div>
+</nav>
+
+<section class="p-10">
+    <h2 class="text-4xl font-bold text-blue-800 mb-8">Nuestros Servicios</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+        <div class="card-servicio opacity-0 translate-y-10 transition-all duration-700 bg-white p-6 rounded-xl shadow-lg hover:scale-105">
+            <h3 class="text-xl font-bold text-blue-700">Mantenimiento Preventivo</h3>
+            <p>Limpieza física y optimización del sistema.</p>
+            <a href="/contacto" class="inline-block mt-4 bg-blue-600 hover:bg-blue-800 text-white px-4 py-2 rounded">Más Información</a>
+        </div>
+
+        <div class="card-servicio opacity-0 translate-y-10 transition-all duration-700 bg-white p-6 rounded-xl shadow-lg hover:scale-105">
+            <h3 class="text-xl font-bold text-blue-700">Reparación de Laptops</h3>
+            <p>Diagnóstico y reparación de fallas comunes.</p>
+            <a href="/contacto" class="inline-block mt-4 bg-blue-600 hover:bg-blue-800 text-white px-4 py-2 rounded">Más Información</a>
+        </div>
+
+        <div class="card-servicio opacity-0 translate-y-10 transition-all duration-700 bg-white p-6 rounded-xl shadow-lg hover:scale-105">
+            <h3 class="text-xl font-bold text-blue-700">Instalación de Software</h3>
+            <p>Instalación de programas, antivirus y sistemas.</p>
+            <a href="/contacto" class="inline-block mt-4 bg-blue-600 hover:bg-blue-800 text-white px-4 py-2 rounded">Más Información</a>
+        </div>
+
+        <div class="card-servicio opacity-0 translate-y-10 transition-all duration-700 bg-white p-6 rounded-xl shadow-lg hover:scale-105">
+            <h3 class="text-xl font-bold text-blue-700">Soporte Remoto</h3>
+            <p>Atención técnica mediante conexión remota segura.</p>
+            <a href="/contacto" class="inline-block mt-4 bg-blue-600 hover:bg-blue-800 text-white px-4 py-2 rounded">Más Información</a>
+        </div>
+
+        <div class="card-servicio opacity-0 translate-y-10 transition-all duration-700 bg-white p-6 rounded-xl shadow-lg hover:scale-105">
+            <h3 class="text-xl font-bold text-blue-700">Redes Domésticas</h3>
+            <p>Configuración de internet, routers y redes WiFi.</p>
+            <a href="/contacto" class="inline-block mt-4 bg-blue-600 hover:bg-blue-800 text-white px-4 py-2 rounded">Más Información</a>
+        </div>
+
+        <div class="card-servicio opacity-0 translate-y-10 transition-all duration-700 bg-white p-6 rounded-xl shadow-lg hover:scale-105">
+            <h3 class="text-xl font-bold text-blue-700">Diagnóstico Técnico</h3>
+            <p>Revisión general del equipo y detección de fallas.</p>
+            <a href="/contacto" class="inline-block mt-4 bg-blue-600 hover:bg-blue-800 text-white px-4 py-2 rounded">Más Información</a>
+        </div>
+    </div>
+</section>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
